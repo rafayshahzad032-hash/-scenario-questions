@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    animation: slideimages 6s infinite;
+}
+
+@keyframes slideimages {
+    0%, 30% {
+        background-image: url("pexels-hurrahsuhail-11068635.jpg");
+    }
+
+    34%, 66% {
+        background-image: url("pexels-hurrahsuhail-11068670.jpg");
+    }
+
+    66%, 100% {
+        background-image: url("pexels-hurrahsuhail-11068770.jpg");
+    }
+} 
+
+h1 {
+    background-color: rgb(149, 250, 158);
+    position: absolute;
+    font-size: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    top: 40%;
+    left: 30%;
+}
+
+h3 {
+    background-color: rgb(149, 250, 158);
+    position: absolute;
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    top: 50%;
+    left: 40%;
+}
